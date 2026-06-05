@@ -1,0 +1,6 @@
+{
+  "name": "Piano Studio Pro",
+  "description": "A high-performance standalone acoustic virtual piano powered by compiling pure C wave-synthesis code directly into raw WebAssembly DSP loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
